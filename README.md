@@ -2,7 +2,7 @@
 
 # Hi there, I'm Leonardo Guerra 👋
 
-**Full Stack Developer** — backend, frontend & cloud — based in São Paulo, Brazil 🇧🇷
+**Full Stack Developer** - backend, frontend & cloud - based in São Paulo, Brazil 🇧🇷
 
 <br>
 
