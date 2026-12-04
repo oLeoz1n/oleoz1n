@@ -7,7 +7,7 @@
   <text x="25" y="35" class="title">Most Used Languages</text>
   <g transform="translate(25, 55)">
     <clipPath id="bar"><rect width="310" height="8" rx="4"/></clipPath>
-    <g clip-path="url(#bar)"><rect x="0.0" y="0" width="90.0" height="8" fill="#3178c6"/><rect x="90.0" y="0" width="60.0" height="8" fill="#7355dd"/><rect x="150.0" y="0" width="48.4" height="8" fill="#f1e05a"/><rect x="198.4" y="0" width="34.2" height="8" fill="#663399"/><rect x="232.6" y="0" width="26.0" height="8" fill="#3572A5"/><rect x="258.6" y="0" width="17.1" height="8" fill="#b07219"/><rect x="275.7" y="0" width="16.9" height="8" fill="#e34c26"/><rect x="292.6" y="0" width="11.5" height="8" fill="#A97BFF"/></g>
+    <g clip-path="url(#bar)"><rect x="0.0" y="0" width="89.8" height="8" fill="#3178c6"/><rect x="89.8" y="0" width="59.9" height="8" fill="#7355dd"/><rect x="149.8" y="0" width="48.8" height="8" fill="#f1e05a"/><rect x="198.6" y="0" width="34.2" height="8" fill="#663399"/><rect x="232.7" y="0" width="25.9" height="8" fill="#3572A5"/><rect x="258.7" y="0" width="17.1" height="8" fill="#b07219"/><rect x="275.7" y="0" width="16.9" height="8" fill="#e34c26"/><rect x="292.6" y="0" width="11.5" height="8" fill="#A97BFF"/></g>
   </g>
   <g transform="translate(25, 85)">
     <circle cx="5" cy="6" r="5" fill="#3178c6"/>
@@ -15,11 +15,11 @@
   </g>
   <g transform="translate(25, 109)">
     <circle cx="5" cy="6" r="5" fill="#7355dd"/>
-    <text x="16" y="10" class="lang">C# <tspan fill="#768390">19.4%</tspan></text>
+    <text x="16" y="10" class="lang">C# <tspan fill="#768390">19.3%</tspan></text>
   </g>
   <g transform="translate(25, 133)">
     <circle cx="5" cy="6" r="5" fill="#f1e05a"/>
-    <text x="16" y="10" class="lang">JavaScript <tspan fill="#768390">15.6%</tspan></text>
+    <text x="16" y="10" class="lang">JavaScript <tspan fill="#768390">15.7%</tspan></text>
   </g>
   <g transform="translate(25, 157)">
     <circle cx="5" cy="6" r="5" fill="#663399"/>
@@ -35,7 +35,7 @@
   </g>
   <g transform="translate(190, 133)">
     <circle cx="5" cy="6" r="5" fill="#e34c26"/>
-    <text x="16" y="10" class="lang">HTML <tspan fill="#768390">5.5%</tspan></text>
+    <text x="16" y="10" class="lang">HTML <tspan fill="#768390">5.4%</tspan></text>
   </g>
   <g transform="translate(190, 157)">
     <circle cx="5" cy="6" r="5" fill="#A97BFF"/>
